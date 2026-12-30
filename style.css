@@ -56,34 +56,8 @@ h1{font-size:2rem;margin:0 0 8px;color:#ffe27a;text-shadow:0 4px 0 #c2206a}h2{ma
 .ctl button[hidden]{display:none}#s3{right:164px;bottom:46px}
 #lc{left:4px}#rc{right:4px}#joy{left:6px;bottom:8px}#up{left:140px;bottom:6px}
 #atk{right:6px;bottom:6px}#block{right:96px;bottom:6px}#s3{right:164px;bottom:6px}#s1{right:96px;bottom:76px}#s2{right:164px;bottom:76px}#special{right:16px;bottom:96px}
-
-/* PREMIUM UPGRADE — character select, HUD and result screen */
-:root{--gold:#ffe27a;--pink:#ff5f9d;--glass:rgba(20,14,48,.88)}
-#menu{background:radial-gradient(ellipse at 50% 18%,#453071aa 0%,#171033eF 48%,#080619f5 100%);backdrop-filter:blur(9px)}
-#home h1{font-size:clamp(1.6rem,4vw,2.7rem);letter-spacing:.04em;background:linear-gradient(100deg,#fff4c2,#ffcb69,#ff6b9e);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 5px 18px #ff8a3d55}
-#pick{justify-content:flex-start;padding:clamp(8px,2vh,20px) 14px 12px;gap:clamp(5px,1.2vh,12px)}
-#pick::before{content:'PILIH PETARUNG';display:block;color:#ffe27a;font-weight:900;letter-spacing:.22em;font-size:clamp(.9rem,2vw,1.35rem);text-shadow:0 0 18px #ffb34766}
-#pick::after{content:'10 fighter  •  pilih gaya bertarungmu';display:block;color:#c9c0e8;font-size:.68rem;letter-spacing:.08em;order:1}
-#sel{width:min(100%,980px);max-height:55vh;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:repeat(5,minmax(90px,1fr));gap:clamp(5px,1vw,12px);padding:8px 6px 12px;scrollbar-width:thin;scrollbar-color:#9d72d6 #171033}
-#sel button{position:relative;min-width:0;min-height:0;height:clamp(104px,18vh,166px);padding:6px 5px 8px;border:1px solid #a99bd966!important;border-radius:15px!important;background:linear-gradient(155deg,#44366fdd,#17112feF 72%)!important;box-shadow:0 7px 18px #0007,inset 0 1px 0 #ffffff24!important;color:#fff!important;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;font-size:clamp(.64rem,1.3vw,.82rem);transition:transform .18s,border-color .18s,box-shadow .18s}
-#sel button canvas{width:100%;height:auto;max-height:105px;object-fit:contain;border-radius:10px;background:radial-gradient(ellipse,#7662a866,#110b28 72%)}
-#sel button[aria-pressed=true]{transform:translateY(-4px) scale(1.025);border:2px solid #ffe27a!important;background:linear-gradient(155deg,#72538f,#2c194d 78%)!important;box-shadow:0 0 0 2px #ffe27a44,0 0 24px #ffb34777,inset 0 1px 0 #fff7!important}
-#sel button[aria-pressed=true]::after{content:'SELECTED';position:absolute;top:5px;right:5px;padding:3px 5px;border-radius:5px;background:#ffe27a;color:#241338;font-size:.48rem;font-weight:950;letter-spacing:.08em}
-#info{width:min(100%,760px);min-height:28px;padding:6px 12px;border:1px solid #ffffff22;border-radius:10px;background:#ffffff0b;color:#eee7ff;font-size:clamp(.65rem,1.3vw,.8rem);text-align:center}
-#match{order:2}#pick .row{order:3;margin-top:2px}#pick .row button{border-radius:12px;min-height:42px}
-#go{border:1px solid #ffd5e5!important;box-shadow:0 5px 18px #e0367a55,inset 0 1px 0 #fff8!important}
-#end{background:radial-gradient(ellipse at 50% 15%,#49316f,#171033 58%,#080619)}
-#endT{font-size:clamp(1.4rem,4vw,2.5rem);letter-spacing:.08em;text-shadow:0 0 24px #ffb34777}
-#endBox{width:min(94vw,760px);padding:clamp(8px,2vw,18px);border:1px solid #ffffff2b;border-radius:18px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 15px 45px #0008;justify-content:center}
-#endP{width:clamp(76px,15vw,140px);height:auto;aspect-ratio:192/208;border:1px solid #ffffff33;border-radius:14px;background:radial-gradient(ellipse,#7a579455,#0a071c)}
-#endS{border-collapse:collapse;color:#f5efff;min-width:min(52vw,420px)}
-#endS th{color:#ffe27a;font-size:.72rem!important;padding:7px 9px!important;border-bottom:1px solid #ffffff30}
-#endS td{padding:6px 9px!important;border-bottom:1px solid #ffffff14;font-size:clamp(.62rem,1.4vw,.78rem)!important}
-#endS tr td:not(:first-child){text-align:center;font-weight:800;color:#fff}
-#end .row{flex-wrap:wrap;justify-content:center}
-#end .row button{min-height:42px;border-radius:11px}
-#end .row button:first-child{background:linear-gradient(#ff6b9e,#b92368)}
-#pm{backdrop-filter:blur(8px);background:#080619cc}
-#pm button{border-radius:12px;min-height:44px}
-@media(max-width:650px){#sel{grid-template-columns:repeat(5,minmax(58px,1fr));gap:4px;padding:4px}#sel button{height:clamp(82px,18vh,124px);padding:3px;font-size:.58rem;border-radius:10px!important}#sel button canvas{max-height:78px}#sel button[aria-pressed=true]::after{font-size:.38rem;padding:2px 3px}#pick{gap:5px}#info{padding:4px 8px;font-size:.62rem}#endBox{gap:6px;padding:6px}#endS{min-width:0}#endS td,#endS th{padding:3px 4px!important;font-size:.56rem!important}#end .row{gap:5px}#end .row button{width:auto;min-width:90px;font-size:.62rem}}
-@media(max-height:430px){#pick{padding:5px 10px;gap:4px}#sel{max-height:49vh;grid-template-columns:repeat(5,minmax(65px,1fr))}#sel button{height:clamp(75px,25vh,112px)}#sel button canvas{max-height:70px}#pick::before{font-size:.8rem}#pick::after{font-size:.56rem}#info{min-height:20px;padding:3px 8px}#pick .row button{min-height:32px}}
+#dim{right:96px;bottom:144px;box-shadow:0 0 12px #9b4dff}
+.ctl button:active svg{animation:pop .3s}@keyframes pop{40%{transform:scale(1.25) rotate(8deg);filter:brightness(1.8)}}
+#sel{grid-template-columns:repeat(6,minmax(0,88px));justify-content:center;width:100%}.opts button{min-width:110px}
+#domain{right:96px;bottom:144px;box-shadow:0 0 12px #5b7cff}
+#sel{grid-template-columns:repeat(7,minmax(0,82px))}
