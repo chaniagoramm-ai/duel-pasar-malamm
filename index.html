@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Duel Pasar Malam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<canvas id="c" width="1280" height="720" aria-label="Arena pertarungan"></canvas>
+<div id="menu" data-s="home">
+<section id="home"><h1>Duel Pasar Malam</h1><button data-go="pick">⚔️ Pertarungan</button><button data-go="set">⚙️ Opsi</button></section>
+<section id="pick"><div id="info"></div><div id="sel"></div><div id="match" class="opts"></div><div class="row"><button data-go="home">Kembali</button><button id="go">Mulai tarung</button></div></section>
+<section id="set"><h2>Opsi</h2><div id="opt" class="opts"></div><button data-go="home">Kembali</button></section>
+<section id="end"><h2 id="endT"></h2><div id="endBox"><canvas id="endP" width="192" height="208"></canvas><table id="endS"></table></div><div class="row"><button id="again">Tarung lagi</button><button data-go="pick">Ganti petarung</button><button data-go="home">Menu</button></div></section>
+</div>
+<button id="pz" aria-label="Jeda">❚❚</button><div id="pm" hidden><button id="res">Lanjut</button><button id="quit">Ke menu</button></div>
+<div id="lc" class="ctl"><div id="joy" aria-label="Joystick"><i></i></div><button data-k="up" id="up"><b>⏫</b><span>Lompat</span></button></div>
+<div id="rc" class="ctl"><button data-k="atk" id="atk"><b>👊</b><span>Serang</span></button><button data-k="s1" id="s1"><b>🦵</b><span>Skill 1</span></button><button data-k="s2" id="s2"><b>💨</b><span>Skill 2</span></button><button data-k="s3" id="s3" hidden></button><button data-k="special" id="special"><b>🔥</b><span>Ultimate</span></button><button data-k="block" id="block"><b>🛡️</b><span>Bertahan</span></button></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
