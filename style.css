@@ -184,8 +184,8 @@ body:not(.play) #og,body:not(.play) #drv{display:none}
 @keyframes masuk{from{opacity:0;transform:translateY(10px)}}
 #homec{filter:drop-shadow(0 0 16px #4de8ff99)}
 #pick #stage{position:relative;border:1px solid #4de8ff44;background:linear-gradient(180deg,#4de8ff0d,#a855ff22);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
-#pick #sel{grid-template-columns:repeat(9,minmax(0,1fr))!important;max-width:640px}
-@media(min-width:700px){#pick #sel{grid-template-columns:repeat(17,minmax(0,1fr))!important;max-width:900px}}
+#pick #sel{grid-template-columns:repeat(10,minmax(0,1fr))!important;max-width:640px}
+@media(min-width:700px){#pick #sel{grid-template-columns:repeat(19,minmax(0,1fr))!important;max-width:900px}}
 #menu #sel button{border-radius:3px!important;border-bottom:3px solid var(--t)!important}
 #menu #sel button[aria-pressed=true]{box-shadow:0 0 14px var(--t),0 0 0 2px #fff;transform:translateY(-3px)}
 #vk{font-family:Rajdhani,sans-serif}
@@ -208,3 +208,8 @@ body[data-two] .pad2{display:grid}body[data-two] #lc,body[data-two] #rc,body[dat
 #menu #sel button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 8px var(--t)!important}
 #menu h1,#menu h2{text-shadow:0 0 8px #a855ff}
 #bgfx{will-change:transform;transform:translateZ(0)}
+
+
+/* ikon skill premium */
+#s1,#s2,#s3,#special,#atk,#dim,#domain{border:2px solid #ffd870!important;box-shadow:0 0 0 2px #140f30,0 0 12px #4de8ff88,inset 0 3px 8px #ffffff44,inset 0 -6px 10px #0008!important}
+#special{box-shadow:0 0 0 2px #140f30,0 0 18px #ffb020cc,inset 0 3px 8px #fff5!important}
