@@ -165,3 +165,46 @@ body:not(.play) #og,body:not(.play) #drv{display:none}
 @keyframes mulia{to{box-shadow:0 0 16px 3px #ffe58a}}
 .r.GLORY{color:#1a1030;background:linear-gradient(90deg,#8fe6ff,#fff,#ffd86b);box-shadow:0 0 12px #ffd86b}
 #skyj{position:absolute;left:10px;bottom:10px;width:120px;height:120px;border-radius:50%;background:#1a2a5acc;border:2px solid #ffd86b;z-index:12;touch-action:none}#skyj[hidden]{display:none}#skyj i{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:#fff}
+
+.glorys{border:3px solid #ffe9a0!important;box-shadow:0 0 14px #a855ff,inset 0 0 10px #5ad8ff}
+#vk{position:absolute;inset:0;z-index:60;overflow:auto;padding:8px;background:radial-gradient(#2a1d55,#08051a);color:#fff;text-align:center}
+#vk[hidden]{display:none}#vk h2{margin:4px;color:#ffe9a0}#vk>div{display:flex;gap:8px}
+#vk>div>button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;border:2px solid var(--c);border-radius:14px;background:#120c2c;color:#fff;box-shadow:0 0 12px var(--c)}
+#vk canvas{width:80px}#vk small,#vk i{font-size:10px}#vk span{display:flex;flex-wrap:wrap;justify-content:center;font-size:8px}#vk span>*{width:44px}#vk span svg{width:28px;height:28px}
+
+/* ===== UI premium ===== */
+#menu{font-family:Rajdhani,'Baloo 2',sans-serif;background:#07061a!important;isolation:isolate}
+#bgfx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;max-width:none!important;max-height:none!important;object-fit:cover!important}
+#menu h1,#menu h2,#vk h2{font-family:Orbitron,Rajdhani,sans-serif;letter-spacing:.06em;color:#fff!important;text-shadow:0 0 8px #4de8ff,0 0 22px #a855ff}
+#menu button,#pm button{font-family:Rajdhani,sans-serif!important;font-weight:700;color:#eefaff;border:1px solid #4de8ff88!important;background:linear-gradient(135deg,#1b1746,#0d0b26 60%,#2a1250)!important;border-radius:4px 14px 4px 14px!important;box-shadow:0 0 8px #4de8ff33,inset 0 0 12px #a855ff22;transition:transform .15s,box-shadow .2s,filter .2s;position:relative}
+#menu button:hover,#menu button:focus-visible,#pm button:hover{filter:brightness(1.35);box-shadow:0 0 18px #4de8ffaa,0 0 30px #a855ff66;transform:translateY(-2px)}
+#menu button:active{transform:scale(.96)}
+#home button b{font-family:Orbitron,sans-serif;letter-spacing:.05em}#home button small{color:#9fd8ff}
+#menu[data-s] section:not([hidden]){animation:masuk .35s ease-out}
+@keyframes masuk{from{opacity:0;transform:translateY(10px)}}
+#homec{filter:drop-shadow(0 0 16px #4de8ff99)}
+#pick #stage{position:relative;border:1px solid #4de8ff44;background:linear-gradient(180deg,#4de8ff0d,#a855ff22);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+#pick #sel{grid-template-columns:repeat(9,minmax(0,1fr))!important;max-width:640px}
+@media(min-width:700px){#pick #sel{grid-template-columns:repeat(17,minmax(0,1fr))!important;max-width:900px}}
+#menu #sel button{border-radius:3px!important;border-bottom:3px solid var(--t)!important}
+#menu #sel button[aria-pressed=true]{box-shadow:0 0 14px var(--t),0 0 0 2px #fff;transform:translateY(-3px)}
+#vk{font-family:Rajdhani,sans-serif}
+#menu table{background:#0d0b26cc;border:1px solid #4de8ff55}
+@media(prefers-reduced-motion:reduce){#menu *{animation:none!important;transition:none!important}}
+#card{background:#0a0822cc;border:1px solid #4de8ff66;box-shadow:0 0 14px #a855ff55;padding:4px 8px}
+#menu #card p,#menu #card .sk span{color:#dff6ff!important;opacity:1}
+
+.pad2{display:none;position:absolute;bottom:6px;z-index:20;grid-template-columns:repeat(4,clamp(36px,5.5vw,52px));gap:4px;touch-action:none}
+.pad2.p1{left:6px}.pad2.p2{right:6px}
+.pad2 button{aspect-ratio:1;border-radius:50%;border:2px solid #4de8ff;background:#0d0b26aa;color:#fff;font:700 13px Rajdhani,sans-serif;padding:0;user-select:none;touch-action:none}
+.pad2.p2 button{border-color:#ff4fd8}
+body[data-two] .pad2{display:grid}body[data-two] #lc,body[data-two] #rc,body[data-two] #skyj{display:none!important}
+
+/* menu ringan */
+#homec{filter:none!important}
+#menu button,#pm button{transition:transform .12s!important;box-shadow:none!important}
+#menu button:hover,#menu button:focus-visible{box-shadow:0 0 10px #4de8ffaa!important;filter:none!important}
+#menu #sel button{animation:none!important;contain:paint}
+#menu #sel button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 8px var(--t)!important}
+#menu h1,#menu h2{text-shadow:0 0 8px #a855ff}
+#bgfx{will-change:transform;transform:translateZ(0)}
