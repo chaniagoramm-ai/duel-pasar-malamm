@@ -34,6 +34,7 @@ jobs:
           if [ -f config.xml ]; then
             cp config.xml app/config.xml
           fi
+          sed -i 's/version="1.0.0"/version="1.1.0" android-versionCode="2"/' app/config.xml
           rm -rf app/www/*
           rsync -a \
             --exclude='.git/' \
@@ -60,6 +61,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: OKOPIE-APK
+          name: OKOPIE -APK
           path: app/platforms/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
