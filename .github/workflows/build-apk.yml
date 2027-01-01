@@ -34,7 +34,7 @@ jobs:
           if [ -f config.xml ]; then
             cp config.xml app/config.xml
           fi
-          sed -i 's/version="1.0.0"/version="1.1.0" android-versionCode="2"/' app/config.xml
+          sed -i 's/version="[0-9.]*"/version="1.2.0"/; s/android-versionCode="[0-9]*"/android-versionCode="3"/' app/config.xml
           rm -rf app/www/*
           rsync -a \
             --exclude='.git/' \
