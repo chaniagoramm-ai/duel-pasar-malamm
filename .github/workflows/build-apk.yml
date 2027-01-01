@@ -42,7 +42,13 @@ jobs:
             --exclude='node_modules/' \
             --exclude='config.xml' \
             ./ app/www/
-
+          
+      - name: Setup App Icon
+        run: |
+          mkdir -p app/res
+          cp ikon-512.png app/res/icon.png
+          grep -q 'res/icon.png' app/config.xml || sed -i 's#</widget>#    <icon src="res/icon.png" />\n</widget>#' app/config.xml
+          
       - name: Add Android Platform
         working-directory: app
         run: cordova platform add android
